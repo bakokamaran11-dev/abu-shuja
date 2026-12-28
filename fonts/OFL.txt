@@ -1,0 +1,8 @@
+Vazirmatn — the Kurdish / Arabic-script font of Bako Edit Studio for every user (chosen by Bako, 2026-12-13).
+Files: Vazirmatn-Regular, Medium, Bold, ExtraBold, Black (.ttf), unchanged.
+Copyright 2015 The Vazirmatn Project Authors (https://github.com/rastikerdar/vazirmatn)
+Version: Version 33.003
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL
+https://scripts.sil.org/OFL
+Project: https://github.com/rastikerdar/vazirmatn
